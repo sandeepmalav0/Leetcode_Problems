@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0152-maximum-product-subarray) |
+| [0274-h-index](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0274-h-index) |
 | [0289-game-of-life](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0322-coin-change) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0274-h-index](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0274-h-index) |
 | [0368-largest-divisible-subset](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1048-longest-string-chain](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/1048-longest-string-chain) |
@@ -329,4 +331,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/2104-sum-of-subarray-ranges) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
