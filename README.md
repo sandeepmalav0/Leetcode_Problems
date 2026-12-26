@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0045-jump-game-ii) |
 | [0073-set-matrix-zeroes](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0119-pascals-triangle-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0045-jump-game-ii) |
 | [0072-edit-distance](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0119-pascals-triangle-ii) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0334-increasing-triplet-subsequence) |
 | [0397-integer-replacement](https://github.com/sandeepmalav0/Leetcode_Problems/tree/master/0397-integer-replacement) |
